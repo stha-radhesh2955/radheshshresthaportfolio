@@ -1,43 +1,27 @@
-# Radhesh Shrestha — Portfolio
+# Radhesh Shrestha, portfolio
 
-Personal portfolio website of **Er. Radhesh Shrestha**, Structural Design Engineer and Team Manager at Aron Engineering Pvt. Ltd., with an M.Sc. in Earthquake Engineering.
+Personal website of Er. Radhesh Shrestha, structural design engineer and team manager at Aron Engineering Pvt. Ltd., with an M.Sc. in Earthquake Engineering.
 
-A static site — plain HTML, CSS and JavaScript, with no build step.
+Live at https://stha-radhesh2955.github.io/radheshshresthaportfolio/
+
+A static site in plain HTML, CSS and JavaScript, with no build step.
 
 ## Structure
 
 ```
-index.html        page content
-css/style.css     styles (dark blueprint theme)
-js/main.js        experience, projects, education and skills data + interactions
-assets/           favicon and images
+index.html          all page content
+css/style.css       styles
+js/main.js          project filter, section highlighting, sketch animation
+assets/profile.jpg  portrait
+assets/favicon.svg  browser tab icon
 ```
 
 ## Editing content
 
-Most content lives in arrays at the top of `js/main.js`:
+All text is in `index.html`, section by section.
 
-- `jobs` — experience timeline
-- `projects` — project cards (`r: 'us'` or `r: 'np'` sets the filter)
-- `edu`, `kit`, `train`, `lang` — education, software, training, languages
-
-The intro text, research and contact details are in `index.html`.
-
-## Adding a photo
-
-Put a square photo at `assets/profile.jpg`, then in `index.html` replace
-
-```html
-<div class="mono-av" aria-hidden="true">RS</div>
-```
-
-with
-
-```html
-<img class="mono-av" src="assets/profile.jpg" alt="Radhesh Shrestha">
-```
-
-and add `object-fit:cover;` to the `.mono-av` rule in `css/style.css`.
+- **Add a project:** copy one `<li>` inside `<ol class="projects">`. Set `data-r="us"` or `data-r="np"` so the filter puts it under United States or Nepal.
+- **Change the photo:** replace `assets/profile.jpg` with another portrait, ideally 3:4 and about 1000 px wide.
 
 ## Run locally
 
@@ -45,4 +29,4 @@ Open `index.html` in a browser.
 
 ## Hosting
 
-Served with GitHub Pages from the `main` branch root.
+GitHub Pages serves the root of the `main` branch. A push to `main` updates the live site within a minute or two.
