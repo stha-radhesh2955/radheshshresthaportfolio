@@ -1,0 +1,66 @@
+/* Light timber theme. Loaded after style.css; remove the <link> to go back to the dark theme. */
+:root {
+  color-scheme: light;
+  --bg: #f4ede2;          /* pale sawn pine */
+  --side: #ece1d0;
+  --raise: #faf5ed;
+  --ink: #2b2016;         /* dark walnut */
+  --body: #4a3c2f;
+  --mute: #86725d;
+  --line: #e0d2bd;
+  --line2: #cdb99c;
+  --acc: #a5562a;         /* oiled cedar */
+  --blue: #6f8796;        /* weathered steel, for drawings */
+}
+
+/* the photo, washed out and fixed behind the page */
+body {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(180deg, rgba(244, 237, 226, .80) 0%, rgba(244, 237, 226, .90) 55%, rgba(244, 237, 226, .96) 100%),
+    url("../assets/timber-frame.webp");
+  background-size: cover;
+  background-position: center 30%;
+  background-attachment: fixed;
+}
+/* iOS ignores fixed backgrounds; keep it scrolling there */
+@supports (-webkit-touch-callout: none) {
+  body { background-attachment: scroll; }
+}
+
+/* sidebar: frosted timber panel */
+@media (min-width: 1000px) {
+  aside {
+    background: rgba(236, 225, 208, .82);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border-right-color: var(--line2);
+  }
+}
+.topnav { background: rgba(244, 237, 226, .92); backdrop-filter: blur(6px); }
+
+/* text on light ground */
+.intro-text > p:not(.lede):not(.overline),
+.row ul, .row > div > p:not(.sub),
+.projects li > p:not(.meta):not(.client),
+.papers article > p:last-child { color: var(--body); }
+.btn:hover { color: #fff; }
+::selection { color: #fff; }
+
+/* avatars: warm ring */
+.avatar { border-color: var(--line2); box-shadow: 0 0 0 6px var(--side), 0 0 0 7px var(--line2); }
+.avatar-m { box-shadow: 0 0 0 5px var(--bg), 0 0 0 6px var(--line2); }
+
+/* building drawing in timber tones */
+.art .frame { stroke: #5b4634; }
+.art .core { fill: rgba(196, 150, 95, .22); stroke: #8a6239; }
+.art .core-l { stroke: #8a6239; }
+.art .wave { stroke: var(--blue); }
+
+/* panels sit lighter than the ground */
+.tblock { background: rgba(250, 245, 237, .9); }
+.fig { background: rgba(250, 245, 237, .8); }
+.f-wall { fill: rgba(196, 150, 95, .2); stroke: #8a6239; }
+.f-strut { stroke: #8a6239; }
+.f-open { fill: var(--raise); stroke: #8a6239; }
+.f-curve { stroke: #5b4634; }
