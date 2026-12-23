@@ -18,13 +18,4 @@
     });
   }, { rootMargin: '-35% 0px -60% 0px' });
   document.querySelectorAll('main section').forEach(s => sectionObserver.observe(s));
-
-  // Draw the ground motion trace when the sketch comes into view
-  const art = document.querySelector('.art');
-  if (art) {
-    const artObserver = new IntersectionObserver(entries => {
-      if (entries[0].isIntersecting) { art.classList.add('drawn'); artObserver.disconnect(); }
-    }, { threshold: .4 });
-    artObserver.observe(art);
-  }
 })();
