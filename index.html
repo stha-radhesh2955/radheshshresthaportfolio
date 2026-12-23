@@ -13,12 +13,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
 <div class="wrap">
 
 <aside>
+  <img class="avatar" src="assets/avatar.jpg" alt="Radhesh Shrestha" width="480" height="480">
   <p class="brand">Radhesh Shrestha</p>
   <p class="role">Structural Design Engineer<br>Team Manager, Aron Engineering</p>
   <p class="place">Kathmandu, Nepal</p>
@@ -47,6 +48,7 @@
   <!-- Intro -->
   <section id="about" class="intro">
     <div class="intro-text">
+      <img class="avatar avatar-m" src="assets/avatar.jpg" alt="" width="480" height="480">
       <p class="overline">Structural Design Engineer, Kathmandu</p>
       <h1>Radhesh <span>Shrestha</span></h1>
       <p class="lede">I design houses, additions and site structures for permit and construction, and study how buildings behave when the ground moves.</p>
@@ -58,23 +60,31 @@
       </div>
     </div>
 
-    <figure class="portrait">
-      <div class="stage">
-        <svg class="backdrop" viewBox="0 0 360 450" preserveAspectRatio="none" aria-hidden="true">
-          <path class="bd-frame" d="M70 22V405M160 22V405M250 22V405M340 22V405M14 40H356M14 108H356M14 176H356M14 244H356M14 312H356M14 380H356"/>
-          <path class="bd-dash" d="M4 40L38 380"/>
-          <path class="bd-force" d="M4 40H44M11 108H44M18 176H44M24 244H44M31 312H44M38 380H44"/>
-          <path class="bd-head" d="M52 40l-9-4v8zM52 108l-9-4v8zM52 176l-9-4v8zM52 244l-9-4v8zM52 312l-9-4v8zM52 380l-9-4v8z"/>
-          <path class="bd-ground" d="M40 405H356"/>
-          <path class="bd-hatch" d="M60 405l-7 8M80 405l-7 8M100 405l-7 8M120 405l-7 8M140 405l-7 8M160 405l-7 8M180 405l-7 8M200 405l-7 8M220 405l-7 8M240 405l-7 8M260 405l-7 8M280 405l-7 8M300 405l-7 8M320 405l-7 8M340 405l-7 8"/>
-          <path class="bd-wave" d="M40 436H80L86 432L92 440L98 428L104 446L112 422L120 450L128 418L136 450L144 424L152 446L160 428L168 444L176 431L184 441L192 433L200 439L210 434L220 438L234 435L250 437L270 436H356"/>
-        </svg>
-        <div class="plate">
-          <img src="assets/profile.jpg" alt="Radhesh Shrestha" width="960" height="1280">
-        </div>
-      </div>
+    <figure class="drawing">
+      <svg class="art" viewBox="0 0 420 400" role="img" aria-label="Line drawing of a six-storey frame with an RC core wall, lateral seismic forces on the left and a ground motion trace below">
+        <g class="force">
+          <path d="M40 70H118M56 113H118M72 156H118M86 199H118M98 242H118M108 285H118"/>
+        </g>
+        <path class="force-h" d="M126 70l-9-5v10zM126 113l-9-5v10zM126 156l-9-5v10zM126 199l-9-5v10zM126 242l-9-5v10zM126 285l-9-5v10z"/>
+        <path class="thin dash" d="M40 70L108 285"/>
+        <text class="tacc" x="26" y="58">F6</text>
+        <text x="6" y="312">Equivalent</text><text x="6" y="326">lateral force</text>
+        <g class="sway">
+          <path class="frame" d="M130 330V70M200 330V70M270 330V70M340 330V70M130 70H340M130 113H340M130 156H340M130 199H340M130 242H340M130 285H340"/>
+          <rect class="core" x="200" y="70" width="70" height="260"/>
+          <path class="core-l" d="M200 113L235 92L270 113M200 156L235 135L270 156M200 199L235 178L270 199M200 242L235 221L270 242M200 285L235 264L270 285M200 330L235 307L270 330M235 70V330"/>
+          <text x="211" y="62">RC core</text>
+        </g>
+        <path class="frame" d="M110 330H360"/>
+        <path class="thin" d="M120 338h20M190 338h90M330 338h20" stroke-width="3"/>
+        <path class="thin dash" d="M110 346H360"/>
+        <path class="thin" d="M374 70V330M369 70h10M369 330h10"/>
+        <text x="384" y="170" transform="rotate(90 384 170)">6 storeys</text>
+        <path class="wave" d="M20 376H60L66 372L72 380L78 368L84 386L92 360L100 392L108 356L116 394L124 362L132 388L140 366L148 384L156 370L164 381L172 372L180 379L190 374L200 378L214 375L230 377L250 376H400"/>
+        <text x="300" y="368">Ground motion</text>
+      </svg>
       <figcaption class="tblock">
-        <div class="tb-head"><span>Radhesh Shrestha</span><span class="tb-no">S-001</span></div>
+        <div class="tb-head"><span>Six-storey frame, lateral system</span><span class="tb-no">S-001</span></div>
         <div class="tb-row">
           <div><small>Role</small>Team Manager</div>
           <div><small>Registration</small>NEC 31842 Civil "A"</div>
@@ -254,6 +264,6 @@
   </footer>
 </main>
 </div>
-<script src="js/main.js?v=4"></script>
+<script src="js/main.js?v=5"></script>
 </body>
 </html>

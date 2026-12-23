@@ -12,7 +12,8 @@ A static site in plain HTML, CSS and JavaScript, with no build step.
 index.html          all page content
 css/style.css       styles
 js/main.js          project filter, section highlighting, sketch animation
-assets/profile.jpg  portrait
+assets/avatar.jpg   circular sidebar portrait (square crop)
+assets/profile.jpg  full photo, used as the link-preview image
 assets/favicon.svg  browser tab icon
 ```
 
@@ -21,7 +22,7 @@ assets/favicon.svg  browser tab icon
 All text is in `index.html`, section by section.
 
 - **Add a project:** copy one `<li>` inside `<ol class="projects">`. Set `data-r="us"` or `data-r="np"` so the filter puts it under United States or Nepal.
-- **Change the photo:** replace `assets/profile.jpg` with another portrait, ideally 3:4 and about 1000 px wide.
+- **Change the photo:** replace `assets/avatar.jpg` with a square head-and-shoulders crop (about 480 x 480 px). `assets/profile.jpg` is the full photo used when the link is shared.
 
 ## Run locally
 
